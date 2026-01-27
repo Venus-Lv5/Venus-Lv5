@@ -18,6 +18,11 @@ I regularly share my projects to showcase my progress. Feel free to explore them
 
 
 ## Favorite Project
+<a href="https://github.com/Venus-Lv5/APB3-to-SPI">
+  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
+  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=APB3-to-SPI&theme=aura" />
+</a>   
+
 <a href="https://github.com/Venus-Lv5/UART_VIP_Verification">
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Verification&theme=radical" />
