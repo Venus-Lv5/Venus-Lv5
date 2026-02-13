@@ -25,6 +25,3 @@ I regularly share my projects to showcase my progress. Feel free to explore them
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Validate&theme=aura" />
 </a>    
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=radical)
-
