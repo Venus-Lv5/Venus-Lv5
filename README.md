@@ -13,15 +13,15 @@ I regularly share my projects to showcase my progress. Feel free to explore them
 ## Favorite Project
 <a href="https://github.com/Venus-Lv5/Design_and_Verification_SPI_master_IP">
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=Design_and_Verification_SPI_master_IP&theme=tokyonight" />
+  <img align="left" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Venus-Lv5&repo=Design_and_Verification_SPI_master_IP&theme=tokyonight" />
 </a>   
 
 <a href="https://github.com/Venus-Lv5/UART_VIP_Verification">
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Verification&theme=radical" />
+  <img align="left" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Verification&theme=radical" />
 </a>    
 
 <a href="https://github.com/Venus-Lv5/UART_VIP_Validate">
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Validate&theme=aura" />
+  <img align="left" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Venus-Lv5&repo=UART_VIP_Validate&theme=aura" />
 </a>    
